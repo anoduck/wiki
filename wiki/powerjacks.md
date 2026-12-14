@@ -18,4 +18,4 @@ will need to know the size and how to measure it. So here are two images providi
 
 ![How to measure a jack]({{ /assets/img/jack-measure.jpg | relative_url }})
 
-![Jack Sizes]({{ /assets/img/jack-sizes.jpg | relative_url }})
+![Jack Sizes](https://anoduck.github.io/assets/img/jack-sizes.jpg)
