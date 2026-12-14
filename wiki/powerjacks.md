@@ -16,6 +16,6 @@ Everything electronic is going to need power, and if they primarily are comprise
 Barrel jacks are one of the most commonly used power connectors for electronic equipment available, and if by chance you are missing one or need to find one, then you
 will need to know the size and how to measure it. So here are two images providing information on that.
 
-![How to measure a jack](/assets/img/jack-measure.jpg)
+![How to measure a jack]({{ /assets/img/jack-measure.jpg | relative_url }})
 
-![Jack Sizes](/assets/img/jack-sizes.jpg)
+![Jack Sizes]({{ /assets/img/jack-sizes.jpg | relative_url }})

@@ -11,7 +11,7 @@ __This is my online, open, and GitHub powered wiki. Here you will find, all thin
 Below is the index for our site. It is painfully, and I do mean painfully maintained by hand. So, I hope you enjoy it.
 
 |                                              |                                                     |                                          |                                        |
-| :------------------------------------------: | :-------------------------------------------------: | :--------------------------------------: | :------------------------------------: |
+|:--------------------------------------------:|:---------------------------------------------------:|:----------------------------------------:|:--------------------------------------:|
 |          [Font Config](font_config)          | [Does not support OpenBSD](unsupported_for_OpenBSD) |        [Programming](programming)        |          [Oddities](oddities)          |
 | [File And Disk Recovery](file_disk-recovery) |       [datetime and time](datetime_timetime)        |          [General Links](links)          | [Web Development Tools](web_dev_tools) |
 |   [Command Line Tools](command_line_tools)   |            [Git Wiki](git-wiki-skeleton)            | [Alternative Web Browsers](web_browsers) |          [xprofile](xprofile)          |
@@ -36,6 +36,7 @@ Below is the index for our site. It is painfully, and I do mean painfully mainta
 |             [info_doc](info-doc)             |                  [u-boot](u-boot)                   |           [dotfiles](dotfiles)           |          [cachedir](cachedir)          |
 |            [buildroot](buildroot)            |                [makefile](makefile)                 |                [gpg](gpg)                |            [regexp](regexp)            |
 |           [LanguageTool](langtool)           |               [Terminals](terminals)                |          [pinetab-v](pinetab-v)          |       [device tree](devicetree)        |
+|                                              |               [etiquette](etiquette)                |  [Development Procedure](dev_procedure)  |                                        |
 
 [![pages-build-deployment]()](https://github.com/anoduck/wiki/actions/workflows/pages/pages-build-deployment)
 

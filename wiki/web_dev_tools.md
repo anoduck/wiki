@@ -11,6 +11,14 @@
  
 > Tools for web development found useful
 
+### [SimpleIcons](https://simpleicons.org)
+
+When I say they have almost every contemporary brand icon I can think of, I mean that I attempted to exhaust
+the icon list by scrolling down until I reached the bottom of the page and failed. They have EVERYTHING your
+heart ever could possibly desire.
+
+- [SimpleIcons Repo](https://github.com/simple-icons/simple-icons)
+
 ### [Htmlboilerplates.com](https://htmlboilerplates.com)
 
 Is a site that really deserves some praise, and a donation if you can afford it, as it provides the very useful service of allowing
