@@ -33,4 +33,4 @@ combined infinitely.
 
 ### Pages on Authentication
 
-| [yubikey](yubikey) | [skey](skey) | [x9_9](x9_9) |
+| [yubikey](yubikey) | [x9_9](x9_9) |
