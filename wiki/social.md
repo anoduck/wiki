@@ -16,11 +16,12 @@
 Social Media Osint
 ------------------
 
-Busey ipsum dolor sit amet. Did you feel that? Look at me - I'm not out of breath anymore!Sometimes horses cough and fart at the same time, so stay out of the range of its butt muscle because a horses butt muscle is thick.These kind of things only happen for the first time once.
+Obtaining information from social media has changed drastically over the years. At one time it was a
+proverbial goldmine of discovery, but those days are sadly long gone. Over the years, as more and more members
+of the population adopted social media, these sites had to drastically change how they performed business. In
+the early days, these sites operated with somewhat of an open door policy, because it is how they acquired new
+users and made it easier for developers to integrate new features with their services. 
 
-The magic Indian is a mysterious spiritual force, and we're going to Cathedral Rock, and that's the vortex of the heart.Did you feel that? Look at me - I'm not out of breath anymore!Have you urinated? Have you drained your bladder? Are you free? Because if you haven't it will only come out later. I'm giving you some information that your bodily fluids may penetrate your clothing fibre's without warning.
-
-These kind of things only happen for the first time once.The best way to communicate is compatible. Compatible communication is listening with open ears and an open mind, and not being fearful or judgemental about what you're hearing.You ever roasted doughnuts? 
 
 ### Twitter / X
 
@@ -36,4 +37,4 @@ Here are some links:
 
 Since Elon's takeover of Twitter, the API has changed significantly, and now is now longer freely available to
 developers. Cost for Access is rather steep at $100 per month. So, good luck getting anything to work on
-twitter.
+twitter. 
