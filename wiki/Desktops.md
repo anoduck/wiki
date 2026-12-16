@@ -37,7 +37,7 @@ between a desktop environment and a window manager, just as there is a differenc
 unit and a computer. Window managers refer to software the manages rendering of windows/screens, where desktop
 environments refer to homogenous working environment that window managers make up a part of. 
 
-### Our Fucking Fantastic table of Desktop Environments
+### Our Fricking Fantastic table of Desktop Environments
 
 (Which will more than likely never fully reach anything close to resembling comprehensivity.)
 
