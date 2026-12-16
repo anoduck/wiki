@@ -23,7 +23,6 @@ terminology they might not be familiar with.
 
 * Hacking = To use an item in a manner in which it was not intended.
 * Newb = Someone who is just learning. In reality, we are all just newbs.
-* Tard = "Nobody goes full retard, nobody."
 * Tater = A term of endearment used to refer to someone the speaker is fond of.
 * Taterhead = Similar to the above "tater", but with more endearment.
 * Repo = Short for software repository, or a place where software source is stored.
