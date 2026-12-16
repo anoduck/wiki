@@ -26,7 +26,7 @@ Below is the index for our site. It is painfully, and I do mean painfully mainta
 |         [Spreadsheets](spreadsheet)          |          [Virtualization](virtualization)           |            [FreeBSD](freebsd)            |        [Networking](networking)        |
 |                 [Hugo](hugo)                 |               [unikernel](unikernel)                |            [Firefox](firefox)            |            [ffmpeg](ffmpeg)            |
 |              [bibtex](biblatex)              |                    [melt](melt)                     |      [Project Management](projman)       |          [Plantuml](plantuml)          |
-|             [Pipewire](pipewire)             |           [File Managers](file_managers)            |            [GnuPlot](gnuplot)            |          [Biblatex](biblatex)          |
+|             [Pipewire](pipewire)             |           [File Managers](file_managers)            |            [GnuPlot](gnuplot)            |                  ---                   |
 |              [Mermaid](mermaid)              |               [Databases](databases)                |  [OpenBSD Wireguard](openbsd-wireguard)  |          [Hardware](hardware)          |
 |                [OSsec](ossec)                |                     [Zsh](zsh)                      |        [Web Servers](web_servers)        |               [IRC](irc)               |
 |              [OpenSSL](openssl)              |           [Web Frameworks](webframeworks)           |           [Encoding](encoding)           |     [Content Security Policy](CSP)     |
