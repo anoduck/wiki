@@ -36,7 +36,6 @@ Below is the index for our site. It is painfully, and I do mean painfully mainta
 |             [info_doc](info-doc)             |                  [u-boot](u-boot)                   |           [dotfiles](dotfiles)           |          [cachedir](cachedir)          |
 |            [buildroot](buildroot)            |                [makefile](makefile)                 |                [gpg](gpg)                |            [regexp](regexp)            |
 |           [LanguageTool](langtool)           |               [Terminals](terminals)                |          [pinetab-v](pinetab-v)          |       [device tree](devicetree)        |
-|                                              |               [etiquette](etiquette)                |  [Development Procedure](dev_procedure)  |                                        |
 
 [![pages-build-deployment]()](https://github.com/anoduck/wiki/actions/workflows/pages/pages-build-deployment)
 
