@@ -79,7 +79,7 @@ mkdir -p kali-config/common/debian-installer/
 wget https://gitlab.com/kalilinux/recipes/kali-preseed-examples/-/raw/master/kali-linux-full-unattended.preseed -O kali-config/common/debian-installer/preseed.cfg
 ```
 
-#### Build that shit
+#### Build that shite
 
 ```bash
 ./build.sh -v

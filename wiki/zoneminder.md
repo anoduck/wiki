@@ -60,9 +60,9 @@ an accessory for your device.
 
 If you want to use a power cord to provide a plug-in wired power source, you will need to find a way to get power to
 your camera. Either a nearby power socket, an extension cord, or an extended power supply cable will be required.
-This will require some planning out beforehand. Just keep in mind, that voltage drop does exist, and is a bitch.
+This will require some planning out beforehand. Just keep in mind, that voltage drop does exist, and is a witch.
 
-Lastly, for those anal retentive bastards, who want everything in a tidy organized package, there is POE. The
+Lastly, for those anal retentive dufuss, who want everything in a tidy organized package, there is POE. The
 benefit of POE is that both power and connectivity are delivered over the same cable. The drawback is that
 stating the device is POE compatible is not puritanistic dogma, but rather a sprititualistic system of belief. In other
 words, it is rather a state of mind than cold hard reality. A device may claim to be POE, but in reality will
@@ -92,7 +92,7 @@ experience by painful means is that NVRs (Network Video Recorders) for POE syste
 builtin. Which means an additional POE injector or switch is not needed.
 
 Lastly, analog devices are surprisingly popular and probably rank second most popular connectivity option on
-the list. They have been around forever, so simple a retarded monkey could setup, and the analog wire has a
+the list. They have been around forever, so simple a caveman could setup, and the analog wire has a
 very low voltage drop over long distances. Unless being powered via solar, these devices will need two
 hookups, one for the analog wire and a second for the power supply.
 

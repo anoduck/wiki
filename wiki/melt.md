@@ -11,7 +11,7 @@
 
 Melt is a command line video editing framework. In other words, it basically is the command line interface to
 the python MLT framework. Verbatim, MLT is "an open source multimedia framework, designed and developed for television broadcasting."
-Which is a fancy way of saying it does a lot of shit, so by solely using the command line, it is a garuantee you
+Which is a fancy way of saying it does a lot of shite, so by solely using the command line, it is a garuantee you
 won't have a clue in the world to what your actually doing. In fact, right below the introduction it states,
 "The easiest way to try out and learn MLT is by using shotcut." Sadly, for those of us broke hackers with a
 cheap vidcard on their server, this isn't quite an option. So, please forgive me as I try to make sense of
@@ -56,7 +56,7 @@ group, until the next `-group` flag is encountered.
 
 #### Services
 
-Services do shit, and is where all the fancy shit happens. All services generate output in one form or
+Services do shite, and is where all the fancy shite happens. All services generate output in one form or
 another, except consumers. Consumers do not produce any output, because... obviously... they consume whatever the 
 input is. The following is a list, I shamelessly ripped off of the Linux Magazine tutorial of melt. It shows
 the the different types of services provided by melt and provides a short description.

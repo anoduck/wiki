@@ -19,7 +19,7 @@ Content Security Policy
 > Shit be changing, Bro.
 
 In the ignorance of youth, this did not seem like such a big deal, and would have been disregarded as
-unnecessary details. This was before cross site scripting was commonly used, now you have to keep that shit
+unnecessary details. This was before cross site scripting was commonly used, now you have to keep that shite
 locked down to prevent these types of attacks.
 
 Content Security Policy header value is one part of the server header that is sent from the client to the server

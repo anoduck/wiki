@@ -98,7 +98,7 @@ See also: alternative steps below.
 You committed a change that you were not supposed to and need to undo the commit. In git this is referred to
 as "reverting", because you are returning to a previous state.
 
-Before you get over exuberent reverting shit, you need to discover the hash of the latest commit. This can be
+Before you get over exuberent reverting shite, you need to discover the hash of the latest commit. This can be
 done using `git log`.
 
 ```bash

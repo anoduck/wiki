@@ -19,6 +19,6 @@ Web Frameworks
 Web Frameworks have enjoyed and long and illustrious career, and as long as there exists a world wide web,
 there will always be a place for them. There are a few of us, who remember opening up microsoft word to create
 a rocking website to host on [geocities](https://neocities.org). Well, those days have long been gone. People don't
-have time for that shit anymore, so now they use a webframework.
+have time for that shite anymore, so now they use a webframework.
 
 | [hugo](hugo) | [public-inbox](public_inbox) | [publicfile](publicfile) |

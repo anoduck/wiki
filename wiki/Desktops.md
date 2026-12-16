@@ -41,7 +41,7 @@ environments refer to homogenous working environment that window managers make u
 
 (Which will more than likely never fully reach anything close to resembling comprehensivity.)
 
-For our fucking fantastic table of Desktop Environments we will:
+For our flippin fantastic table of Desktop Environments we will:
 * Define whether it is a Desktop Environment or a Window Manager.
 * Whether it includes Sausages.
 * Difficulty of setup.

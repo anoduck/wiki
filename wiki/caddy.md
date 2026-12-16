@@ -235,7 +235,7 @@ got nothing.
 
 #### Caddyfile
 
-> It's a bitch, but get used to it.
+> It's a witch, but get used to it.
 
 ##### Structure
 

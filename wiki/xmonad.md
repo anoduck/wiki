@@ -7,7 +7,7 @@
 #
 ```
 
-## XMonad: Are you fucking kidding me?
+## XMonad: Are you flippin kidding me?
 
 XMonad is a minimalistic window manager implemented and written completely in Haskell. Since, Haskell is unlike
 any other programming language out there, and possesses many exceptions. The average user, a gentile in the land

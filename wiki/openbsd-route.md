@@ -7,7 +7,7 @@
 #
 ```
 
-Route your shit!
+Route your shite!
 ================
 
 A less than practical, most inadequate, barely unuseable, guide to network routes on OpenBSD.
@@ -19,7 +19,7 @@ A less than practical, most inadequate, barely unuseable, guide to network route
 sudo route show
 ```
 
-- Delete that bitch:
+- Delete that witch:
 
 ```bash
 sudo route delete -inet $NETWORK_IP4_ADDRESS -netmask $NETWORK_MASK

@@ -36,14 +36,14 @@ list them all, it is not nearly such a fantastic task as to hit some favorites a
 * Debian/Ubuntu: "I run Ubuntu, although it is really just Debian unstable" distros.
 * Redhat/Fedora: "I still own an 8-Track player" distro.
 * Gentoo: "Compile the Kernel on Linux, before actually using linux" distro.
-* Slackware: "If it works well, don't fuck with it" distro.
+* Slackware: "If it works well, don't feck with it" distro.
 * Suse: Does anyone use this anymore?
 * Arch: "Hi! My name is Bert, and I use Arch" distro. 
 
 #### Favorites
 * Alpine: Pretty lean and mean.
 * Devian: Like Debian, without system-d.
-* Voidlinux: "Qwerky little bastard."
+* Voidlinux: "Qwerky little dufus."
 * Slackware: "I have no complaints."
 * Kali: Because I must.
 

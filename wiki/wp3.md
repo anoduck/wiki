@@ -283,7 +283,7 @@ set ssid Shifty_Susan
 set proxy noproxy
 # Ignore pydns log
 ignore pydns_server
-# Start that shit (Admittedly, I added 'that shit')
+# Start that shite (Admittedly, I added 'that shite')
 start
 ```
 

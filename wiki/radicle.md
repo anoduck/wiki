@@ -11,7 +11,7 @@ The Radicle VCS file system
 
 Radicle is a distributed encrypted peer-to-peer decentralized network for code collaboration and publishing.
 It was designed to be a version control system without the need of large centralized repository hosting hubs,
-like github. It is sheerly cool shit.
+like github. It is sheerly cool shite.
 
 Install and configuration
 -------------------------

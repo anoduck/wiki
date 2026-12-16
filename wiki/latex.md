@@ -39,7 +39,7 @@ No time to wax philosophical here, the layout of latex documents is pretty basic
 % The you begin your document here.
 \begin{document}
 
-You can write some shit down here if you want.
+You can write some shite down here if you want.
 
 
 % This is where you end the file, like so:

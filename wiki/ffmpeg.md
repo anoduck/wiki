@@ -10,7 +10,7 @@
 
 ## ffmpeg
 
-Let me start this page clearly stating the truth of the subject at hand, that is ffmpeg is fucking __AWESOME!__ 
+Let me start this page clearly stating the truth of the subject at hand, that is ffmpeg is flippin __AWESOME!__ 
 Admittedly, I have not had to use it as much as others, but everytime I have used it, I have discovered a
 whole new functionality to the program, that simply rocks the bejeezus out of me. As far as I can tell, it can
 do just about anything with video media that needs to be done. 

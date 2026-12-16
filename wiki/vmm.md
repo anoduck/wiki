@@ -17,7 +17,7 @@ created, and by then virtualization had become an old hat. Comparatively, VMM is
 still does not provide graphical support for desktop environments. There is also confusion over how to
 properly configure networking to allow virtual machine instances to access an external network. This confusion
 comes from the active development status of the VMM solution. Perhaps one day, the mysteries of this method
-will be further ironed out. (Whatever the fuck that means.)
+will be further ironed out. (Whatever the heck that means.)
 
 Primer on OpenBSD VM Creation
 ------------------------------

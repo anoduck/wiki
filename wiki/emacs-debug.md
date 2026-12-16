@@ -10,7 +10,7 @@
 
 ## Troubleshooting Emacs
 
-For when shit goes pear shaped, you have this annoying as hell message that keeps popping up, or your Emacs
+For when shite goes pear shaped, you have this annoying as hell message that keeps popping up, or your Emacs
 session locks up without any warning and leaves you high and dry without any indication where this lock up is
 coming from.
 

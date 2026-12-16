@@ -123,7 +123,7 @@ to finally roll up my sleeves to figure out how it is done. Below, is what I cam
     process_args(args)
 
 
-# This is some fancy shit.
+# This is some fancy shite.
 def process_args(args: argparse.Namespace):
     match args.module:
         case "cap":

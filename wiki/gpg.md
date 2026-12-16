@@ -9,7 +9,7 @@
 
 # GPG: The Gnu Privacy Guard encryption standard.
 
-It does pretty cool shit.
+It does pretty cool shite.
 
 It started off as a completely free and open source implementation of the PGP standard, but has diverged
 significantly recently to make it no long 100% compatible with PGP.

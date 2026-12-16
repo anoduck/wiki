@@ -27,7 +27,7 @@ etc, etc... The directive for this usally goes in the first tier after you have 
 and/or site address, but not in OpenBSD's httpd. In OpenBSD's httpd, this directive get's placed under the
 `Directory` directive leading one to mistakenly interpret it as a parameter to enable guests to view an index
 of the contents of the directory defined in the above `directory` directive. Which it does do, but also
-controls the ability for the server to serve any file named "index.html". Which makes it really fucking
+controls the ability for the server to serve any file named "index.html". Which makes it really flippin
 confusing. Take a look at the example:
 
 ```conf

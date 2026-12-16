@@ -57,7 +57,7 @@ HTTPDIR="/etc/httpd.conf.d"
 REPODIR="/local/location/of/files"
 
 if [ "$EUID" -ne 0 ]; then
-  echo "Yo! You gotta be root to run this shit! Fool!"
+  echo "Yo! You gotta be root to run this shite! Fool!"
   echo "Try using sudo."
   exit
 else

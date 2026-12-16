@@ -458,7 +458,7 @@ pass in on egress proto tcp from <spamd-noscan> to any port smtps
 # Pass diverted traffic back to smtp
 pass in log on egress proto tcp from <spam-scan> to any port smtps
 
-# Pass that shit back out
+# Pass that shite back out
 pass out log on egress proto tcp to any port smtp
 ```
 

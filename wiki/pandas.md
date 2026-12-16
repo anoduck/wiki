@@ -30,7 +30,7 @@ accomplished. It is brilliant, yes, but so was the first land mine.
 4. Add column headers to pre-existing dataframe: `$DATAFRAME_NAME.columns = ['$COLUMN_NAMES']`
 5. Find the most common occurring value in a column: 
     ```python
-    df = pd.DataFrame({'care': 98, 'robert': 43, 'shit': 100}, columns=['word', 'score'])
+    df = pd.DataFrame({'care': 98, 'robert': 43, 'shite': 100}, columns=['word', 'score'])
     grouped = df.groupby('word')
     word_rep = grouped['word'].agg(lambda x: x.mode().iloc[0])
     ```

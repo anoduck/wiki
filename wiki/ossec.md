@@ -24,7 +24,7 @@ Glad you asked. Sounds like it's time for another one of our glorious tables.
 | labels     | OSsec                           | OSint                          |
 | ------     | -----                           | -----                          |
 | Stands for | Open Source Security            | Open Source Information        |
-| focuses    | Securing and unsecuring systems | Collecting information on shit |
+| focuses    | Securing and unsecuring systems | Collecting information on shite |
 
 ### Sections
 

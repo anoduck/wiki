@@ -15,7 +15,7 @@
 
 ## The SDR Crash Course
 
-Everything you ever wanted to know about SDR, if only the bastard had finished the wiki page on it. ROFL...
+Everything you ever wanted to know about SDR, if only the dufus had finished the wiki page on it. ROFL...
 
 Having no background in engineering, electronics, radio technology, and having learned everything I know about
 computers on my own; entering the world of radio frequencies has been quite an uphill challenge.
