@@ -8,6 +8,8 @@ __This is my online, open, and GitHub powered wiki. Here you will find, all thin
 
 ## Index
 
+[All Wiki Pages](all-pages)
+
 Below is the index for our site. It is painfully, and I do mean painfully maintained by hand. So, I hope you enjoy it.
 
 |                                              |                                                     |                                          |                                        |
