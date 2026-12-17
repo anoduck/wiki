@@ -6,8 +6,6 @@ __This is my online, open, and GitHub powered wiki. Here you will find, all thin
 
 -----
 
-## Index
-
 [All Wiki Pages](all-pages)
 
 Below is the index for our site. It is painfully, and I do mean painfully maintained by hand. So, I hope you enjoy it.
@@ -55,14 +53,4 @@ I have begun to run out of room for links in my sidebar. I will need to add some
 
 - [Semantic Versioning](https://semver.org)
 - [Conventional Commits](https://www.conventionalcommits.org/)
-
------
-
-## TODO:
-
-- [ ] Fix the "Posts" page. Which is blank, it should be a list of posts.
-- [ ] Turn off default light page style, setup dark page style to constant on.
-- [ ] Turn off display of the "Edit" link for Posts.
-- [ ] Merge with old vimwiki
-- [x] Merge with old dokuwiki
 
