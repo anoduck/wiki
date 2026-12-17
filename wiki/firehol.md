@@ -9,8 +9,6 @@
 
 ## Firehol: Now, that's something different
 
-THIS PAGE IS A WIP!
-
 If you have ever taken a survey of firewall technologies for linux, you will find a great abundance of
 software intended to make configuration and setup of firewalls easier. Not being the biggest fan of iptables,
 we can understand this. It is not that configuring iptables is complicated or difficult, but it is that
