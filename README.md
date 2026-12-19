@@ -13,7 +13,7 @@ Below is the index for our site. It is painfully, and I do mean painfully mainta
 |                                              |                                                     |                                          |                                        |
 | :------------------------------------------: | :-------------------------------------------------: | :--------------------------------------: | :------------------------------------: |
 |          [Font Config](font_config)          | [Does not support OpenBSD](unsupported_for_OpenBSD) |        [Programming](programming)        |          [Oddities](oddities)          |
-| [File And Disk Recovery](file_disk-recovery) |       [datetime and time](datetime_timetime)        |                   ---                    | [Web Development Tools](web_dev_tools) |
+| [File And Disk Recovery](file_disk-recovery) |       [datetime and time](datetime_timetime)        |           [ledger](ledger)               | [Web Development Tools](web_dev_tools) |
 |   [Command Line Tools](command_line_tools)   |            [Git Wiki](git-wiki-skeleton)            | [Alternative Web Browsers](web_browsers) |          [xprofile](xprofile)          |
 |             [Org Mode](orgmode)              |                   [Emacs](emacs)                    |         [vnc-configuration](vnc)         |       [Public DNS Servers](dns)        |
 |       [UserAgents for Use](useragent)        |            [Firewall Systems](firewall)             |              [Shell](shell)              |  [Service Managers](service_managers)  |
