@@ -13,7 +13,7 @@ Below is the index for our site. It is painfully, and I do mean painfully mainta
 |                                              |                                                     |                                          |                                        |
 | :------------------------------------------: | :-------------------------------------------------: | :--------------------------------------: | :------------------------------------: |
 |          [Font Config](font_config)          | [Does not support OpenBSD](unsupported_for_OpenBSD) |        [Programming](programming)        |          [Oddities](oddities)          |
-| [File And Disk Recovery](file_disk-recovery) |       [datetime and time](datetime_timetime)        |           [ledger](ledger)               | [Web Development Tools](web_dev_tools) |
+| [File And Disk Recovery](file_disk-recovery) |       [datetime and time](datetime_timetime)        |             [ledger](ledger)             | [Web Development Tools](web_dev_tools) |
 |   [Command Line Tools](command_line_tools)   |            [Git Wiki](git-wiki-skeleton)            | [Alternative Web Browsers](web_browsers) |          [xprofile](xprofile)          |
 |             [Org Mode](orgmode)              |                   [Emacs](emacs)                    |         [vnc-configuration](vnc)         |       [Public DNS Servers](dns)        |
 |       [UserAgents for Use](useragent)        |            [Firewall Systems](firewall)             |              [Shell](shell)              |  [Service Managers](service_managers)  |
@@ -30,7 +30,7 @@ Below is the index for our site. It is painfully, and I do mean painfully mainta
 |              [Mermaid](mermaid)              |               [Databases](databases)                |  [OpenBSD Wireguard](openbsd-wireguard)  |          [Hardware](hardware)          |
 |                [OSsec](ossec)                |                     [Zsh](zsh)                      |        [Web Servers](web_servers)        |               [IRC](irc)               |
 |              [OpenSSL](openssl)              |           [Web Frameworks](webframeworks)           |           [Encoding](encoding)           |     [Content Security Policy](CSP)     |
-|       [Search Engines](search_engines)       |             [File Systems](filesystem)              |             [Markup](markup)             |                  ---                   |
+|       [Search Engines](search_engines)       |             [File Systems](filesystem)              |             [Markup](markup)             |            [Anubis](anubis)            |
 |       [Authentication](authentication)       |            [Email Client](email_clients)            |             [Gopher](gopher)             |           [NFS](nfs-server)            |
 |              [windows](windows)              |              [docker / podman](podman)              |             [USB IP](usbip)              |        [Dev Tooling](dev_tool)         |
 |             [info_doc](info-doc)             |                  [u-boot](u-boot)                   |           [dotfiles](dotfiles)           |          [cachedir](cachedir)          |
