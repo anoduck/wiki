@@ -31,7 +31,7 @@ Here is my page on zsh --> [zsh](zsh)
 
 * [zi](https://github.com/z-shell/zi)
 
-### Neat tricks
+### Shell Snippets
 
 This section is to cover neat tricks that are too cool to be tucked away in a section of their own.
 
@@ -44,7 +44,7 @@ cat <<EOF> $FILE
 > EOF
 ```
 
-### Require SuperUser Privileges
+#### Require SuperUser Privileges
 
 While performing some server configuration work, this convenient script was written to make copying the
 configuration file over and restarting the server more convenient. It's importance is the simple conditional
@@ -156,7 +156,7 @@ case "$1" in
     ;;
 esac
 ```
-##### More Advanced Example of a case switch for bash
+#### More Advanced Example of a case switch for bash
 
 This example was directly taken from a deprecated script once used to launch a
 remote desktop session using one of several methods.
@@ -250,17 +250,42 @@ bye
 EOF
 ```
 
-### Newly Discovered Commands
+### Shell Commands
 
-Recently a few new commands have been encountered, that have never been seen before, or I have seen and didn't care to
-investigate. Either way, they listed below to help me remember them for later.
+Recently a few shell commands have been encountered which I thought deserved further investigation.
+
+#### Getent and The Administrative Database
+
+Getent is a tool for the command line that queries records of the system administrative database, and
+supposedly it is an inheritance of Sun Solaris. Now, the next thing you might be tempted to ask is what is the
+administrative database, and this is where things begin to take a turn. Both [Oracle](https://docs.oracle.com/cd/E86824_01/html/E54764/getent-1m.html)
+and [geeksforgeeks](https://www.geeksforgeeks.org/linux-unix/getent-command-in-linux-with-examples/) claim
+that the administrative database represents the accumulated configuration which occurs across several local
+configuration files, and determined by the name service switch which occurs in `/etc/nsswitch.conf`. While this
+definition appears to be true for Linux and Solaris, it is not necessarily the case in OpenBSD, which does not
+possess a `/etc/nsswitch.conf` file. Nonetheless, OpenBSD does query the configuration created across nearly
+an identical set of configuration files. Merely, it appears the set of files to query is hardcoded rather than
+configuration file dependent in OpenBSD.
+
+Below is a table listing what can be queried, where it is queried, a description of the query, and an example of
+the query itself.
+
+|   Query   | Where is it Queried |        Description of the Query        |       Example Query        |
+| :-------: | :-----------------: | :------------------------------------: | :------------------------: |
+|  passwd   |    `/etc/passwd`    |          User account details          |    `getent passwd root`    |
+|   group   |    `/etc/groups`    |      System groups and membership      |    `getent group sudo`     |
+|   hosts   |    `/etc/hosts`     |       hostnames and ip addresses       | `getent hosts local.host`  |
+| services  |        `???`        | Network services, ports, and protocols |   `getent services ssh`    |
+| networks  |        `???`        |      Network names and addresses       | `getent networks loopback` |
+| protocols |        `???`        |           Network protocols            |   `getent protocols tcp`   |
+|  shadow   |    `/etc/shadow`    |        Encrypted user passwords        |    `getent shadow odin`    |
 
 #### newgrp
 
 Newgroup allows a user to initiate and finalize changes to group membership without having to log out and in again.
 This feature becomes handy when the user does not need to lose any established environment variables.
 
-#### Directory Stack
+#### The Directory Stack
 
 Both Bash and Zsh provide a virtual directory stack used to aid navigation through complex paths. The utilization of this stack
 is performed with the `pushd` command, the removal of entries from this stack is performed with the `popd` command, and the viewing of this
